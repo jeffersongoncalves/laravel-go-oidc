@@ -1,5 +1,9 @@
 # Laravel Go OIDC
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-oidc?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-oidc/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-oidc/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-oidc/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-oidc?style=flat-square)](LICENSE.md)
+
 Sign users in with any OpenID Connect provider (Keycloak, Okta, Auth0, Entra ID, Authentik, Zitadel...) in a [Laravel for Go](https://go.laravel.com) app: the package reads the provider's discovery document, registers it as a social login provider, links each identity (issuer + subject) to a user in an `oidc_identities` table, and ships redirect, callback and logout handlers.
 
 Go take on [jeffersongoncalves/laravel-oidc](https://github.com/jeffersongoncalves/laravel-oidc) and the login flow of [filament-oidc](https://github.com/jeffersongoncalves/filament-oidc). The PHP package needed laravel/socialite; here the framework's `auth/social` runs the OAuth part (state, PKCE, code exchange) and the profile comes from the provider's userinfo endpoint.
